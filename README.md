@@ -36,3 +36,7 @@ The xVAULT project explicitly states that support is available only for installa
 - This repository index intentionally lists only xShip and xStream from the Michaz feed; the official xVAULT feed is included as a separate upstream source.
 - Dependencies such as ResolveURL and Python modules are resolved by Kodi from configured repositories. Some dependencies may require an additional upstream repository.
 - No XShim add-on is included.
+
+## Research archive
+
+The inventory of nine Kodi ZIP archives recovered from the user's device is documented in [Kodi archive inventory — 2026-12-04](docs/kodi-archive-inventory-2026-12-04.md). It records relevant upstream repository candidates and rejects an altered xVAULT installer containing an unrelated audio file. The inventory is research only; unverified repositories and wizard tools are not automatically included in the PVUL catalogue.
