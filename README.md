@@ -39,4 +39,5 @@ The xVAULT project explicitly states that support is available only for installa
 
 ## Research archive
 
-The inventory of nine Kodi ZIP archives recovered from the user's device is documented in [Kodi archive inventory — 2026-12-04](docs/kodi-archive-inventory-2026-12-04.md). It records relevant upstream repository candidates and rejects an altered xVAULT installer containing an unrelated audio file. The inventory is research only; unverified repositories and wizard tools are not automatically included in the PVUL catalogue.
+- [Kodi archive inventory — 2026-12-04](docs/kodi-archive-inventory-2026-12-04.md): inventory of the nine ZIP archives recovered from the device.
+- [Kodi inbox extraction — 2026-12-04](docs/kodi-inbox-extraction-2026-12-04.md): extracted repository metadata, FilmPalastEx descriptor, Kodi cache profiles, wizard metadata and security review notes from the four new incoming messages.
