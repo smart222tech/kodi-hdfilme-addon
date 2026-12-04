@@ -1,0 +1,32 @@
+name: Build PVUL Kodi Repository
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Repository installer version
+        required: true
+        default: "1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate XML and build ZIP
+        run: |
+          python3 scripts/build_repository.py --version "${{ inputs.version }}"
+
+      - name: Publish installer ZIP as GitHub Release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          gh release create "v${VERSION}" "dist/repository.pvul-${VERSION}.zip" \
+            --title "PVUL Kodi Repository ${VERSION}" \
+            --notes "Kodi 22 repository installer. The add-ons are fetched from their original upstream repositories."
